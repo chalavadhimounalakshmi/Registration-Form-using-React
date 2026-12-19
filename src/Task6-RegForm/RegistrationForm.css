@@ -1,0 +1,272 @@
+
+
+/* task6 registrationform */
+
+/* 
+   
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, #root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* 
+   MAIN BACKGROUND
+ */
+
+.registration-page {
+    min-height: 100vh;
+    width: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #482052,
+        #663875,
+        #38204b
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px;
+    font-family: Arial, sans-serif;
+}
+
+/* 
+   REGISTRATION CARD
+*/
+
+.registration-card {
+    width: 100%;
+    max-width: 400px;
+
+    background-color: #f8f6f9;
+
+    padding: 15px 25px;
+
+    border-radius: 15px;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.registration-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* 
+   HEADING
+*/
+
+.registration-card h1 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+
+    color: #29384a;
+
+    margin-bottom: 2px;
+}
+
+.registration-card h5 {
+    text-align: center;
+    color: #888;
+
+    font-size: 12px;
+    font-weight: normal;
+
+    margin-bottom: 8px;
+}
+
+/* 
+   LABELS
+*/
+
+.registration-card form > label {
+    display: block;
+
+    text-align: left;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #393044;
+
+    margin-top: 4px;
+    margin-bottom: 2px;
+}
+
+/* 
+   INPUT FIELDS
+ */
+
+.registration-card input[type="text"],
+.registration-card input[type="email"],
+.registration-card input[type="password"],
+.registration-card select {
+    width: 100%;
+    height: 36px;
+
+    padding: 7px 10px;
+
+    border: 1px solid #ded6e2;
+    border-radius: 7px;
+
+    outline: none;
+
+    background-color: white;
+
+    font-size: 13px;
+
+    margin-bottom: 2px;
+
+    transition: all 0.3s ease;
+}
+
+/* INPUT FOCUS */
+
+.registration-card input:focus,
+.registration-card select:focus {
+    border-color: #75447b;
+
+    box-shadow: 0 0 0 3px rgba(117, 68, 123, 0.12);
+}
+
+/* 
+   GENDER AND SKILLS
+ */
+
+.gender-options,
+.skills-options {
+    display: flex;
+
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 2px;
+    margin-bottom: 3px;
+}
+
+/* RADIO AND CHECKBOX LABELS */
+
+.registration-card .gender-options label,
+.registration-card .skills-options label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 4px;
+
+    margin: 2px 0;
+
+    font-size: 13px;
+    font-weight: normal;
+
+    color: #444;
+
+    cursor: pointer;
+}
+
+/* RADIO AND CHECKBOX */
+
+.registration-card input[type="radio"],
+.registration-card input[type="checkbox"] {
+    margin: 0;
+
+    accent-color: #60336e;
+
+    cursor: pointer;
+}
+
+/* 
+   REGISTER BUTTON
+ */
+
+.registration-card button {
+    width: 100%;
+    height: 38px;
+
+    padding: 8px;
+
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(
+        90deg,
+        #54265f,
+        #80508b
+    );
+
+    color: white;
+
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.4px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px rgba(84, 38, 95, 0.2);
+
+    transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+
+.registration-card button:hover {
+    background: linear-gradient(
+        90deg,
+        #3e1b4b,
+        #63336f
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 15px rgba(84, 38, 95, 0.3);
+}
+
+/* 
+   RESPONSIVE DESIGN
+ */
+
+@media (max-width: 400px) {
+
+    .registration-page {
+        padding: 10px;
+    }
+
+    .registration-card {
+        padding: 15px 18px;
+    }
+
+    .registration-card h1 {
+        font-size: 20px;
+    }
+
+    .skills-options,
+    .gender-options {
+        gap: 8px;
+    }
+}
+
+
+

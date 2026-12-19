@@ -123,16 +123,45 @@
 
 //TASK-5
 //Create an Instagram-style Post Card application using React.
-import React from 'react';
-import PostCard from './Task5-usestate/PostCardApp';
+// import React from 'react';
+// import PostCard from './Task5-usestate/PostCardApp';
 
-export default function App() {
-    return (
-        <div>
-            <PostCard
-                username="Prabhas"
-                caption="Luxury isn't a choice, it's a lifestyle. 🔥👑"
-            />
-        </div>
-    );
-}
+// export default function App() {
+//     return (
+//         <div>
+//             <PostCard
+//                 username="Prabhas"
+//                 caption="Luxury isn't a choice, it's a lifestyle. 🔥👑"
+//             />
+//         </div>
+//     );
+// }
+
+//Task DropDown
+// import React from 'react';
+// import Dropdown from './Task6-Dropdown/Dropdown';
+
+// export default function App() {
+//     return (
+//         <div>
+//             <Dropdown
+                
+//             />
+//         </div>
+//     );
+// }
+//
+// Task-6 Registration form 
+// import React,{Component} from 'react'
+// import RegistrationForm from './Task6-RegForm/RegistrationForm'
+
+// export default class App extends Component {
+//   render() {
+//     return (
+//       <div>
+//       <RegistrationForm/>
+        
+//       </div>
+//     )
+//   }
+// }
